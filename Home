@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syntriva Ecosystem</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+  <header class="bg-gray-800 py-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center px-6">
+      <h1 class="text-2xl font-bold text-indigo-400">Syntriva Ecosystem</h1>
+      <nav class="space-x-4">
+        <a href="#ecosystem" class="hover:text-indigo-300">Ecosystem</a>
+        <a href="#blueprints" class="hover:text-indigo-300">Blueprints</a>
+        <a href="#income" class="hover:text-indigo-300">Income Systems</a>
+        <a href="#contact" class="hover:text-indigo-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="text-center py-20 px-4">
+    <h2 class="text-4xl font-bold mb-4 text-indigo-400">AI-Driven Income Automation</h2>
+    <p class="text-gray-300 max-w-2xl mx-auto">
+      Syntriva connects modular GPT agents, automation frameworks, and content systems
+      into one adaptive AI ecosystem designed for sustainable online growth.
+    </p>
+    <a href="#ecosystem" class="mt-8 inline-block bg-indigo-500 text-white py-2 px-6 rounded-lg hover:bg-indigo-600 transition">
+      Explore System
+    </a>
+  </section>
+
+  <section id="ecosystem" class="py-16 bg-gray-800">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-indigo-400 mb-6">Ecosystem Map</h3>
+      <p class="text-gray-300 mb-8">
+        Core: Commandry — directs connected GPTs and agents for business automation.
+      </p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 bg-gray-700 rounded-xl">
+          <h4 class="text-xl font-bold mb-2">Commandry Core</h4>
+          <p>Central logic hub managing modules, data flow, and AI agents.</p>
+        </div>
+        <div class="p-6 bg-gray-700 rounded-xl">
+          <h4 class="text-xl font-bold mb-2">Automation Layer</h4>
+          <p>Custom GPTs handle workflows, scheduling, and data sync.</p>
+        </div>
+        <div class="p-6 bg-gray-700 rounded-xl">
+          <h4 class="text-xl font-bold mb-2">Income Modules</h4>
+          <p>Monetization systems across content, affiliate, and automation services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="blueprints" class="py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-indigo-400 mb-6">Blueprints</h3>
+      <p class="text-gray-300 mb-4">Explore and integrate ready-to-use GPT blueprints.</p>
+      <ul class="list-disc list-inside text-gray-400">
+        <li>⚙️ Commandry Income Matrix</li>
+        <li>🎨 VoiceGPT & Content Creator Suite</li>
+        <li>📊 Automation Command Chains</li>
+        <li>💼 Freelance & Marketplace Referrals</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="income" class="py-16 bg-gray-800">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-indigo-400 mb-6">Income Systems</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-700 p-6 rounded-xl">
+          <h4 class="text-xl font-bold mb-2">Content Automation</h4>
+          <p>AI-generated videos, blogs, and faceless marketing assets.</p>
+        </div>
+        <div class="bg-gray-700 p-6 rounded-xl">
+          <h4 class="text-xl font-bold mb-2">Affiliate & Referral Streams</h4>
+          <p>Automated promotion loops with GPT-managed product matching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 text-center">
+    <h3 class="text-3xl font-semibold text-indigo-400 mb-6">Contact / Join</h3>
+    <p class="text-gray-300 mb-4">Collaborate, contribute, or get early access.</p>
+    <a href="mailto:team@syntriva.ai" class="bg-indigo-500 text-white py-2 px-6 rounded-lg hover:bg-indigo-600 transition">
+      Email Us
+    </a>
+  </section>
+
+  <footer class="bg-gray-800 py-4 text-center text-gray-500 text-sm">
+    © 2025 Syntriva Ecosystem. All rights reserved.
+  </footer>
+</body>
+</html>
